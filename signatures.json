@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "curve": "secp256k1",
+    "order": "fffffffffffffffffffffffffffffffebaaedce6af48a03bbfd25e8cd0364141",
+    "signature_count": 16,
+    "digest": "SHA-256 reduced modulo curve order",
+    "signature_encoding": "r and s are unsigned 32-byte integers represented as 64-character hex strings",
+    "incident_id": "IR-17",
+    "nonce_profile": "see recovered incident evidence",
+    "operator_noise_notes": [
+      "archived marker CREST{decoy_signature_01_e519e0767f}; not a signature record",
+      "archived marker CREST{decoy_signature_02_2345606c2f}; not a signature record",
+      "archived marker CREST{decoy_signature_03_9f7e0439b4}; not a signature record",
+      "archived marker CREST{decoy_signature_04_bd548ea66b}; not a signature record",
+      "archived marker CREST{decoy_signature_05_61d0e74b81}; not a signature record",
+      "archived marker CREST{decoy_signature_06_a6cf06563b}; not a signature record",
+      "archived marker CREST{decoy_signature_07_b919170aa3}; not a signature record",
+      "archived marker CREST{decoy_signature_08_03374ee4ac}; not a signature record",
+      "archived marker CREST{decoy_signature_09_49550cc110}; not a signature record",
+      "archived marker CREST{decoy_signature_10_efb3c81f32}; not a signature record"
+    ]
+  },
+  "signatures": [
+    {
+      "id": 1,
+      "message": "audit-entry-0001",
+      "hash": "7a950dbb20117a168e848bffc27d3114a1f4f712a038da7f53825b221c655573",
+      "r": "3518aeeaeaf6eb48fdae5ecaa64824c91f74033b336684301bb6d55b36f9db7c",
+      "s": "ca07217fb43acc5500c66018c4ae61de01d36025401128caf16d444cb9392d69"
+    },
+    {
+      "id": 2,
+      "message": "audit-entry-0002",
+      "hash": "56af37e1eebcdda0c88262276df975cd281c74845163be44900cdb7a8a574119",
+      "r": "302f112bd92645d05cd10ecc91ce7135acef584ff2ca52e8c114e5896b2a481d",
+      "s": "a18116a92034cb05204a1a4200d2a0d1c2a6625964ffe15a69fb059120157b77"
+    },
+    {
+      "id": 3,
+      "message": "audit-entry-0003",
+      "hash": "9c37449ff7c26573d483d9f0745d95d27758d7c5baf69e1c3bef12335a78cae3",
+      "r": "f9670ae4b2307d44f3d47c775ca54987176ff71493f0269015e48f34839aafd0",
+      "s": "e36cd1397050637cb1d80d5a9a73515b02e1c00aae64f1b1b9c7d910fdb8cb94"
+    },
+    {
+      "id": 4,
+      "message": "audit-entry-0004",
+      "hash": "e673b8b2e1defc0fd10de617e943beed50929fc829dfcafa996514cadac36ebe",
+      "r": "a46eeccef11ac3d99813adf4bf3384cfb15cbf3103bced4749f6192858ae2fbf",
+      "s": "0c4b9b7d5dfaee70989959d51311d0fe600edb362c21571a47bfb536d298cdd2"
+    },
+    {
+      "id": 5,
+      "message": "audit-entry-0005",
+      "hash": "b6d67349584e88863df2d88147fb940f703be2d37ad89c57ee9a2936a1b03ea0",
+      "r": "e2fb60fbb6cc0d48314f2a506632bb4a5c4848987307851b1512a945489bc7dd",
+      "s": "fa1e80c5dd6dd6537f085d39d7ca0d12fcd07c95eb85b9f54041993ce757155d"
+    },
+    {
+      "id": 6,
+      "message": "audit-entry-0006",
+      "hash": "c092d55a041c4d3fdf3d9dceaa03ef40017dc31664efebbf248d768f1c95f41c",
+      "r": "bfb8f59c73d570f0e9de4e17e776a9af3ef2fc72c5aae4c6bfb6d62a87b2622d",
+      "s": "83e167607b4d13cc7144bd99a6462c0c16cb5b9ef0fe3da810691464188b7c0c"
+    },
+    {
+      "id": 7,
+      "message": "audit-entry-0007",
+      "hash": "f0f22748a639077b2e90990ebe118456b90a1462763b1100ac8caa47589373e2",
+      "r": "7d6d31f2504eff66896f5c4e9bfe6dd67afef459712911541f4e1f98bbbd5a8c",
+      "s": "3abca7ff2cf026008799bd29f2c905f6ff3b911cdb15885073fc381efac5ee80"
+    },
+    {
+      "id": 8,
+      "message": "audit-entry-0008",
+      "hash": "af2d96a6aff725f144f2efb741ae4b7812338a5caf484c65a923250d10ceb1dd",
+      "r": "9495087c896a0f17f31e7f161031288073fbe4028d0b2786b23628336f123bf7",
+      "s": "c89f5897ed6d9b857fb5b6fef7e3ff154bf766383d34070b33ff3c73bebc2d2b"
+    },
+    {
+      "id": 9,
+      "message": "audit-entry-0009",
+      "hash": "175e66e43aeba626bfec6a535bb352425e80a9b677ea3ef73f22acb16219b16d",
+      "r": "e65967e1f7320623b50941caa52e0480b507548a9c77d64e62e3c516a76a7a07",
+      "s": "7cc724ac2fd3fc4e75c0989f28dec6a52a31f8a47ece23dcb5a3471f2e56bb45"
+    },
+    {
+      "id": 10,
+      "message": "audit-entry-0010",
+      "hash": "511a8940d9327127db7525dc52ee3fe5aa551c77a5768151ed93f4db7e2699a1",
+      "r": "3b4319ec6d98192342838bf2cb762282cada4d07626c794c751422c2962b5ff5",
+      "s": "deda189a97ed4292b23f80e8c537ed4ff490f17e61ff29ab989ee89586fd1502"
+    },
+    {
+      "id": 11,
+      "message": "audit-entry-0011",
+      "hash": "b5c3513e378d2253e2a7db1fb7dc07ace0d7bd59eb1cb4fd7eb01f91cfb5deca",
+      "r": "c4e77e4504e70f1c8fc563be5a239c2222511c71508a84ad51cc6edee1754f4b",
+      "s": "1d9e3d185e51309ca81de38f2a074b5bdc7d05665e9166b25aa02f194448eb21"
+    },
+    {
+      "id": 12,
+      "message": "audit-entry-0012",
+      "hash": "8f8ff5078de3023d6299261cf7c4536438b36c0c683528b186236993f4b70985",
+      "r": "26679b564fed0589c40eee69b5bab92da08decd7380dd0a4ce8797515c22b799",
+      "s": "9feed11722230962e996537776444745b0e3fc4094ac66ba151223d46430a116"
+    },
+    {
+      "id": 13,
+      "message": "audit-entry-0013",
+      "hash": "82c1aded17dfe342621da97f037df1828bfe4bc2ba536269828db4d2541ea361",
+      "r": "aed031c218c4a3c2392a1fcf97717cc6de21246240d4fdc037719817c7355962",
+      "s": "8ecaa87e82a990921b9a7af342882423135ea9d1d03b6ff8b71bb6b76184eea5"
+    },
+    {
+      "id": 14,
+      "message": "audit-entry-0014",
+      "hash": "29d65c686f6af36f5d32f2865a5388f63bf6cb000de3aa29786f6f240aff1ad1",
+      "r": "0867d803b5977619c3b72ff5bbe6578409fb9235c17c04b0fba677e75eb7f081",
+      "s": "ef39284cc19287e7cf5f86020d02c244fca7ae146b449a485ce072eb4762dca8"
+    },
+    {
+      "id": 15,
+      "message": "audit-entry-0015",
+      "hash": "f205a5b13ebea6ebe78e8eed5ffa039e21345789416d3bbb2a7915f998b31bef",
+      "r": "6b69071a51cd062648b466d25d61a185768c11f6681e9741b5028c26ea0575d0",
+      "s": "f363b9fa90c1d2564a9cb5325bdfafbed35adb1b84522c35f2b86b4d9aa084e5"
+    },
+    {
+      "id": 16,
+      "message": "audit-entry-0016",
+      "hash": "d43e4a697ea5c2b905b717c29dedac44708347989ebe00c65ec6faf2b5880be8",
+      "r": "eadd4b7e1ce61dba60702b32176b951d4570d66ce7a0d8486ca790f7a201e6e0",
+      "s": "c1295eab6769d7e84b5aa79b65fc08003493bec842c299310bda3ddae9c41a9c"
+    }
+  ]
+}
