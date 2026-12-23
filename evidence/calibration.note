@@ -1,0 +1,6 @@
+IR-17 calibration scrap (partially damaged)
+
+The active quantization unit was a power of two. The archived profile covered exponents 18 through 31 inclusive.
+The value 24 appears in a margin, but the note does not establish whether it is an exponent, a byte count, or a stale revision number.
+
+Required procedure: infer the parameter from the signature equations and validate it against all records. A single matching signature is not sufficient evidence.
